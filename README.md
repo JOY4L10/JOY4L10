@@ -1,65 +1,107 @@
-# Hi there! 👋 I'm Joyal
 
-A passionate first-year Computer Science student at Amal Jyothi College of Engineering, diving deep into the world of technology!  I'm especially fascinated by the potential of Data Science and AI to revolutionize how we live, and I'm on a constant quest to learn and grow in these exciting fields.
+<!-- ================= INTRODUCTION ================= -->
+
+<h1>
+  <img src="./luffy.gif" width="60" align="center" alt="Yo!">
+  I'm Joyal Varghese
+</h1>
+
+**Aspiring Software Engineer**
+
+I'm a third-year Computer Science Engineering student at Amal Jyothi College of Engineering, driven by curiosity and a passion for software development.
+
+Focused on strengthening my technical foundations, exploring emerging technologies, and developing efficient solutions to real-world problems.
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 📅 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JOY4L10&theme=dracula&height=300" alt="GitHub Activity Graph">  </p>
-
-## What I'm Learning and Working With
-
-I'm currently engrossed in learning Java, building a strong foundation alongside my experience in other programming languages. I love the creative process of transforming ideas into reality through code and design, whether it's crafting a user-friendly website or exploring the insights hidden within data.
-
-**Programming Languages:**
-
-
----
-
-
-<p align="center">
-  <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/c-programming.png" alt="C" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" alt="MySQL" width="50" height="50">
+  <img src="./gitshooter.svg" alt="GitHub Contribution Graph" width="100%">
 </p>
 
-**Technologies & Tools:**
+<!-- ================= TECH STACK ================= -->
+
+## 💻 What I'm Learning and Working With
+
+Currently strengthening my foundation in programming, data structures and algorithms, and software development through continuous learning and hands-on practice.
+
+### Programming Languages
 
 <p align="center">
-  <img src="https://img.icons8.com/color/48/000000/figma.png" alt="Figma" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/flutter.png" alt="Flutter" width="50" height="50">
-  <img src="https://img.icons8.com/color/48/000000/web-design.png" alt="Web Design" width="50" height="50">  
+  <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/c-programming.png" alt="C" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" alt="MySQL" width="48" height="48">
 </p>
 
-
-## My Interests
-
-I'm captivated by the power of Data Science and AI to address real-world challenges and unlock new possibilities. I'm actively seeking opportunities to deepen my understanding of these areas and contribute to meaningful projects.  I'm also passionate about creating seamless and visually engaging web experiences.
-
-## My GitHub Stats
+### Technologies & Tools
 
 <p align="center">
-  
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JOY4L10&theme=dracula)](https://github.com/JOY4L10)
-
-
+  <img src="https://img.icons8.com/color/48/000000/figma.png" alt="Figma" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/flutter.png" alt="Flutter" width="48" height="48">
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/000000/web-design.png" alt="Web Design" width="48" height="48">
 </p>
+
+<!-- ================= INTERESTS ================= -->
+
+## 🎯 My Interests
+
+- Software Engineering
+- Data Structures and Algorithms
+- Backend Development
+- Cloud Computing
+- Artificial Intelligence
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📈 GitHub Stats
 
 <p align="center">
-  
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JOY4L10&layout=compact&langs_count=8&theme=dracula)](https://github.com/JOY4L10?tab=repositories)
+  <img src="./gitorbit.svg" alt="GitHub Streak Stats" width="100%">
 </p>
 
-## Let's Connect!
+<!-- ================= CERTIFICATIONS ================= -->
 
-I'm always eager to connect with fellow tech enthusiasts and discuss new ideas and collaborations.  Feel free to reach out!
+## 🎓 Certifications & Learning
+
+- **Data Structures and Algorithms using Java** — NPTEL
+- **Database Management Systems** — NPTEL
+- **AWS Cloud Foundations**
+
+<!-- ================= SOCIAL LINKS ================= -->
+
+## 🤝 Let's Connect!
+
+I'm open to professional connections, learning opportunities, and collaborations.
 
 <p align="center">
-  <a href="mailto:[your_email]@gmail.com"><img src="https://img.icons8.com/fluency/48/000000/mail.png" alt="Email" width="30" height="30"></a>
-  <a href="https://www.linkedin.com/in/[your_linkedin_username]" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="30" height="30"></a>
-  <a href="https://www.instagram.com/_jo_al__" target="_blank"><img src="https://img.icons8.com/color/48/000000/instagram-new--v1.png" alt="Instagram" width="30" height="30"></a>
+  <a href="https://www.linkedin.com/in/JOY4L">
+    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="35" height="35">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/JOY4L10">
+    <img src="https://img.icons8.com/fluency/48/github.png" alt="GitHub" width="35" height="35">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/_jo_al__">
+    <img src="https://img.icons8.com/color/48/000000/instagram-new--v1.png" alt="Instagram" width="35" height="35">
+  </a>
 </p>
 
----
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <i>Learning. Building. Evolving.</i>
+</p>
