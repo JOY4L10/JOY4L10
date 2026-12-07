@@ -3,7 +3,7 @@
 
 <h1>
   <img src="./luffy.gif" width="60" align="center" alt="Yo!">
-  I'm Joyal Varghese
+   I'm Joyal Varghese
 </h1>
 
 **Aspiring Software Engineer**
